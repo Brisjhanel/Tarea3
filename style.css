@@ -1,0 +1,52 @@
+.padre{
+    background-color: rebeccapurple;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 7fr 2fr;
+    grid-template-rows: 1fr 5fr 1fr;
+}
+.padre .menu{
+    background-color: rosybrown;
+    grid-column: 1/3;
+    grid-row: 1/2;
+}
+.padre .contenido{
+    background-color: beige;
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.padre .ads{
+    background-color: pink;
+    grid-column: 2/3;
+    grid-row: 2/2;
+}
+.padre .pie{
+    background-color: palevioletred;
+    grid-column: 1/3;
+    grid-row: 3/4;
+}
+img{
+    left: 50%;
+    background-color: aqua;
+    width:200px;
+}
+.text1{
+    background-color: plum;
+    font-family: Cambria;
+}
+.dropdown-menu{
+    background-color: powderblue;
+}
+.navbar-nav{
+    background-color: rgb(191, 125, 345);
+}
+.navbar-brand{
+    background-color: rgb(298, 100, 157);
+}
+.bg-light{
+    background-color: orange;
+}
+.navbar-collapse{
+    background-color: rgb(198, 55, 190);
+}
+
